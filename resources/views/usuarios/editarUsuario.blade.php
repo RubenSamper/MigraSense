@@ -149,6 +149,7 @@
                     $('#passwordErrorSpan').parent().show();
                 } else {
                     $('#passwordErrorSpan').text("");
+                    $('#passwordErrorSpan').parent().hide();
                     $('#passwordValido').show();
                 }
             },
