@@ -135,6 +135,12 @@
     }
 
     function validarPasswordUsuario(){
+        if ($('#password').val() === '') {
+            $('#passwordErrorSpan').text("");
+            $('#passwordErrorSpan').parent().hide();
+            $('#passwordValido').hide();
+            return;
+        }
         $.ajax({
             url: "{{ route('usuarios.validarPasswordUsuario') }}",
             type: 'POST',
