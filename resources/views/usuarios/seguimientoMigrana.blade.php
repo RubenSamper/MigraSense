@@ -682,7 +682,7 @@
                                         <form class="migraine-delete-form" method="POST" action="{{ route('usuarios.eliminarMigrana', $episodio->id) }}" onsubmit="return confirm('¿Quieres eliminar este registro de migraña?');">
                                             @csrf
                                             @method('DELETE')
-                                            <button class="migraine-delete-button" type="submit">
+                                            <button class="migraine-delete-button" type="submit" aria-label="Eliminar" title="Eliminar">
                                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                                     <polyline points="3 6 5 6 21 6"></polyline>
                                                     <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
@@ -690,7 +690,6 @@
                                                     <path d="M14 11v6"></path>
                                                     <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
                                                 </svg>
-                                                Eliminar
                                             </button>
                                         </form>
                                     </div>
